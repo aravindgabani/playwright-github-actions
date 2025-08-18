@@ -1,0 +1,16 @@
+# Node / dependencies
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Playwright outputs
+playwright-report/
+test-results/
+*.zip
+
+# Env & local config
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
